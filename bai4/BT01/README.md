@@ -198,36 +198,31 @@ Dưới đây là 5 ảnh chụp màn hình kết quả chạy chương trình.
 ### Hình 1. Kết quả giao diện website
 
 ```
-<img width="1283" height="602" alt="Screenshot 2026-11-29 072828" src="https://github.com/user-attachments/assets/c80d8b3c-4d4d-44b4-a575-48ce8a214b4c" />
-
+Screenshot 2026-11-29 072828.png
 ```
 
 ### Hình 2. Kết quả giao diện website
 
 ```
-<img width="1006" height="312" alt="Screenshot 2026-11-29 072840" src="https://github.com/user-attachments/assets/027bd1d0-d001-4c9a-88bb-abd7a0ee113d" />
-
+Screenshot 2026-11-29 072828.png
 ```
 
 ### Hình 3. Kết quả giao diện website
 
 ```
-<img width="1056" height="357" alt="Screenshot 2026-11-29 072846" src="https://github.com/user-attachments/assets/3a01188e-f4ac-4042-8a8e-d3e52a83dcc8" />
-
+Screenshot 2026-11-29 072846.png
 ```
 
 ### Hình 4. Kết quả giao diện website
 
 ```
- <img width="1123" height="272" alt="Screenshot 2026-11-29 072854" src="https://github.com/user-attachments/assets/fe376418-f677-4b6f-8895-4f1965eaea19" />
-
+ Screenshot 2026-11-29 072854.png
 ```
 
 ### Hình 5. Kết quả giao diện website
 
 ```
-─ <img width="1077" height="495" alt="Screenshot 2026-11-29 072908" src="https://github.com/user-attachments/assets/2b5d1854-f2f7-4536-888e-888f47afbf83" />
-
+─ Screenshot 2026-11-29 072908.png
 ```
 
 ---
