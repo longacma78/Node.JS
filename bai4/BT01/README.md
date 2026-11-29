@@ -298,7 +298,7 @@ http://localhost:3000
 
 **Hình 10: Kết quả chạy npm start**
 
-![Khởi chạy máy chủ](screenshots/buoc-10-khoi-chay-server.png)
+![Khởi chạy máy chủ](Screenshot 2026-11-29 072828.png)
 
 ## Bước 11: Truy cập và kiểm tra website trên trình duyệt
 
