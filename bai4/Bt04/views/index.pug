@@ -1,0 +1,75 @@
+extends layout
+
+block content
+  if errorMessage
+    .alert.alert-error
+      strong Lỗi dữ liệu: 
+      span= errorMessage
+
+  form.score-form(action="/tinh-diem", method="POST", novalidate)
+    .form-group
+      label(for="fullName") Họ và tên sinh viên
+      input#fullName(
+        type="text",
+        name="fullName",
+        placeholder="Nhập họ tên (VD: Nguyễn Thành Long)",
+        value=(formData && formData.fullName ? formData.fullName : '')
+      )
+
+    .form-row
+      .form-group
+        label(for="regularScore") Điểm thường xuyên (20%)
+        input#regularScore(
+          type="number",
+          name="regularScore",
+          step="0.1",
+          min="0",
+          max="10",
+          placeholder="0 - 10",
+          value=(formData && formData.regularScore !== undefined ? formData.regularScore : '')
+        )
+
+      .form-group
+        label(for="midtermScore") Điểm giữa kỳ (30%)
+        input#midtermScore(
+          type="number",
+          name="midtermScore",
+          step="0.1",
+          min="0",
+          max="10",
+          placeholder="0 - 10",
+          value=(formData && formData.midtermScore !== undefined ? formData.midtermScore : '')
+        )
+
+      .form-group
+        label(for="finalScore") Điểm cuối kỳ (50%)
+        input#finalScore(
+          type="number",
+          name="finalScore",
+          step="0.1",
+          min="0",
+          max="10",
+          placeholder="0 - 10",
+          value=(formData && formData.finalScore !== undefined ? formData.finalScore : '')
+        )
+
+    .form-actions
+      button.btn-submit(type="submit") Tính điểm
+      a.btn-reset(href="/") Làm mới
+
+  if result
+    .result-card
+      h2 Kết quả học tập
+      .result-grid
+        .result-item
+          span.label Họ và tên:
+          span.value= result.fullName
+        .result-item
+          span.label Điểm thành phần:
+          span.value TX: #{result.regularScore} | GK: #{result.midtermScore} | CK: #{result.finalScore}
+        .result-item
+          span.label Điểm trung bình:
+          span.value.highlight= result.average
+        .result-item
+          span.label Xếp loại:
+          span(class=`badge ${result.rankClass}`)= result.classification
