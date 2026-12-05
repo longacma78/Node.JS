@@ -1,0 +1,17 @@
+{
+  "name": "bt03",
+  "version": "1.0.0",
+  "description": "Bài 03 - Xây dựng hệ thống giám sát truy cập",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Nguyen Thanh Long",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
