@@ -1,0 +1,38 @@
+extends layout
+
+block content
+  .card.detail-card
+    .card-header
+      h1 Chi tiết quyển sách
+      span.book-code Mã: #{book.id}
+
+    .detail-list
+      .detail-row
+        span.label Tên sách:
+        span.value= book.title
+      .detail-row
+        span.label Tác giả:
+        span.value= book.author
+      .detail-row
+        span.label Thể loại:
+        span.value= book.category
+      .detail-row
+        span.label Năm xuất bản:
+        span.value= book.year
+      .detail-row
+        span.label Số lượng hiện có:
+        span.value
+          if book.quantity > 0
+            span.qty-ok #{book.quantity} quyển (Còn sách)
+          else
+            span.qty-zero 0 quyển (Tạm hết)
+
+    .detail-actions
+      a.btn.btn-secondary(href="/books") Quay lại danh sách
+      a.btn.btn-warning(href=`/books/${book.id}/edit`) Chỉnh sửa
+      form.inline-form(
+        action=`/books/${book.id}/delete`,
+        method="POST",
+        onsubmit="return confirm('Bạn có chắc chắn muốn xóa quyển sách này?')"
+      )
+        button.btn.btn-danger(type="submit") Xóa sách

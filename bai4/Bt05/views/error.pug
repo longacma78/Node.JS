@@ -1,0 +1,7 @@
+extends layout
+
+block content
+  .card.error-card
+    h1.error-code Lỗi #{statusCode}
+    p.error-text= message
+    a.btn.btn-primary(href="/books") Về trang danh sách sách

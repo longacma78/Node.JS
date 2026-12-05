@@ -1,0 +1,17 @@
+{
+  "name": "bt05-quan-ly-thu-vien",
+  "version": "1.0.0",
+  "description": "Website quan ly thu vien theo mo hinh MVC su dung ExpressJS va Pug",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "pug": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}

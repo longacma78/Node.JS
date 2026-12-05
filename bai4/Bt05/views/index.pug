@@ -1,0 +1,64 @@
+extends layout
+
+block content
+  .page-header
+    h1 Danh sách sách trong thư viện
+    .stats
+      span.stat-badge Đầu sách: #{books.length}
+      span.stat-badge Tổng số lượng: #{totalQuantity}
+
+  form.search-bar(action="/books", method="GET")
+    input.search-input(
+      type="text",
+      name="keyword",
+      placeholder="Tìm theo mã sách, tên sách hoặc tác giả...",
+      value=keyword
+    )
+    select.search-select(name="category")
+      option(value="") -- Tất cả thể loại --
+      each cat in categories
+        option(value=cat, selected=(selectedCategory === cat))= cat
+    button.btn.btn-primary(type="submit") Tìm kiếm
+    a.btn.btn-secondary(href="/books") Đặt lại
+
+  if books.length === 0
+    .empty-state
+      p Không tìm thấy quyển sách nào phù hợp với tiêu chí tìm kiếm.
+      a.btn.btn-primary(href="/books") Xem tất cả sách
+  else
+    .table-wrapper
+      table.book-table
+        thead
+          tr
+            th Mã sách
+            th Tên sách
+            th Tác giả
+            th Thể loại
+            th Năm XB
+            th Số lượng
+            th Thao tác
+        tbody
+          each book in books
+            tr
+              td
+                strong= book.id
+              td
+                a.book-link(href=`/books/${book.id}`)= book.title
+              td= book.author
+              td
+                span.tag= book.category
+              td= book.year
+              td
+                if book.quantity > 0
+                  span.qty-ok= book.quantity
+                else
+                  span.qty-zero Hết sách (0)
+              td.actions
+                a.btn-sm.btn-info(href=`/books/${book.id}`) Chi tiết
+                a.btn-sm.btn-warning(href=`/books/${book.id}/edit`) Sửa
+                form.inline-form(
+                  action=`/books/${book.id}/delete`,
+                  method="POST",
+                  onsubmit="return confirm('Bạn có chắc chắn muốn xóa quyển sách này?')"
+                )
+                  button.btn-sm.btn-danger(type="submit") Xóa

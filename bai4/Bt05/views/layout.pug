@@ -1,0 +1,20 @@
+doctype html
+html(lang="vi")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title= title || 'Quản lý thư viện'
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    header.navbar
+      .nav-container
+        a.brand(href="/books") Thư Viện Sách MVC
+        nav.nav-links
+          a(href="/books") Danh sách sách
+          a.btn-nav(href="/books/add") + Thêm sách mới
+
+    main.main-container
+      block content
+
+    footer.footer
+      p Bài 05 - Xây dựng website quản lý thư viện (ExpressJS + Pug + MVC) • Sinh viên: Nguyễn Thành Long
