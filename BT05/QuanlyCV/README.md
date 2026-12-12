@@ -108,7 +108,7 @@ Sau khi chạy thành công, truy cập ứng dụng tại: `http://localhost:50
    - Nhấn **Deploy Web Service** và chờ hệ thống build hoàn tất.
 
 ### 3. Kết quả triển khai
-- **Đường link ứng dụng đã triển khai thành công:** *(Dán link Render của bạn vào đây, ví dụ: `https://quanlycv-bai05.onrender.com`)*
+- **Đường link ứng dụng đã triển khai thành công: https://node-js-1-6cmj.onrender.com/
 - **Ảnh minh họa ứng dụng chạy trên Host:**
 
 ![Kết quả triển khai trên Free Host](./ảnh/anh8.png)
