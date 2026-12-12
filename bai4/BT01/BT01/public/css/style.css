@@ -1,0 +1,402 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+/* HEADER */
+.top-header {
+    background: white;
+    padding: 18px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.top-header h1 {
+    font-size: 22px;
+    color: #2563eb;
+}
+
+.top-header span {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* MENU */
+.menu {
+    background: white;
+    padding: 12px 6%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #475569;
+    padding: 8px 15px;
+    border-radius: 7px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin: auto;
+    padding: 35px 0;
+}
+
+/* TRANG CHU */
+.home-hero {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 45px;
+    background: linear-gradient(135deg, #eff6ff, #eef2ff);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hello {
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    margin: 15px 0;
+    line-height: 1.3;
+}
+
+.hero-content h1 span {
+    color: #2563eb;
+}
+
+.hero-content h2 {
+    font-size: 21px;
+    color: #475569;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    color: #64748b;
+    max-width: 550px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-outline {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid #2563eb;
+    color: #2563eb;
+}
+
+.btn-outline:hover {
+    background: #2563eb;
+    color: white;
+}
+
+/* AVATAR */
+.hero-image {
+    position: relative;
+    width: 280px;
+    height: 280px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.avatar {
+    width: 220px;
+    height: 220px;
+    background: linear-gradient(135deg, #2563eb, #818cf8);
+    border: 10px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 15px 35px rgba(37,99,235,0.2);
+    z-index: 1;
+}
+
+.avatar span {
+    color: white;
+    font-size: 65px;
+    font-weight: bold;
+}
+
+.avatar-decoration {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border: 3px dashed #93c5fd;
+    border-radius: 50%;
+}
+
+/* SECTION */
+.welcome-section {
+    padding: 55px 0 20px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-heading span {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+.section-heading p {
+    color: #64748b;
+}
+
+/* CAC THE */
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.home-card {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: #1e293b;
+    border: 1px solid #e5e7eb;
+    transition: 0.3s;
+}
+
+.home-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+    border-color: #93c5fd;
+}
+
+.card-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eff6ff;
+    border-radius: 12px;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.home-card h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.home-card p {
+    color: #64748b;
+    font-size: 14px;
+    min-height: 65px;
+}
+
+.home-card span {
+    color: #2563eb;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* CAC TRANG CON */
+.assignment {
+    background: white;
+    border-radius: 15px;
+    padding: 35px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.assignment h2 {
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+/* KY NANG */
+.progress {
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    margin: 8px 0 20px;
+    overflow: hidden;
+}
+
+.progress div {
+    height: 100%;
+    background: #2563eb;
+    border-radius: 20px;
+}
+
+/* SO THICH */
+.hobby-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.hobby {
+    background: #eff6ff;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* FORM LIEN HE */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .home-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 550px) {
+    .home-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-image {
+        width: 220px;
+        height: 220px;
+    }
+
+    .avatar {
+        width: 170px;
+        height: 170px;
+    }
+
+    .avatar span {
+        font-size: 50px;
+    }
+
+    .avatar-decoration {
+        width: 195px;
+        height: 195px;
+    }
+
+    .top-header {
+        flex-direction: column;
+        text-align: center;
+    }
+}

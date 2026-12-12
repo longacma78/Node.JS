@@ -1,0 +1,13 @@
+{
+  "name": "bt01",
+  "version": "1.0.0",
+  "description": "Bai tap xay dung website voi Express Framework",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
